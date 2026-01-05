@@ -1,0 +1,794 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+/* --------------------------- header  nav bar  */
+nav{
+    height: auto;
+    width: 100%;
+    /* position: fixed; */
+    background-color: white;
+}
+nav ul{
+      display:flex;
+    justify-content: center;
+}
+nav ul li{
+    list-style: none;
+    padding: 1rem 2rem;
+    box-sizing: border-box;
+}
+nav ul li a{
+    text-decoration-line:none;
+    color: black;
+    font-weight: bold;
+}
+nav ul li a:hover{
+    background-color:rgb(73, 236, 73) ;
+}
+/* ------------------------------nav end */
+/* -----------------------------------------digital design */
+.digital{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(73, 236, 73);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.dig-design{
+    height: auto;
+    width: 30%;
+    background-color: rgb(73, 236, 73);
+    color: black;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.dig-design h1{
+    font-size: 5rem;
+    font-weight: 900;
+    text-align: center;
+    line-height: 1;
+}
+.dig-design p{
+    font-size: small;
+    text-align: justify;
+    /* text-align: center; */
+    /* line-height: 1.5; */
+
+}
+.dig-design button{
+    font-size: 1rem;
+    border-radius: 20px;
+    display: block; 
+    margin: 2rem auto ;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: white;
+}
+/* -------------------------------digital design end */
+/* --------------------------------secound part */
+.secound-part{
+    height: auto;
+    width: 100%;
+    background-color: rgb(255, 253, 251);
+}
+.first-para p{
+    width: 60%;
+    font-weight: bold;
+    font-size: large;
+    padding: 1.5rem;
+    box-sizing:border-box;
+}
+.row{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    /* text-align: justify; */
+    padding:1.5rem ;
+    box-sizing: border-box  ;
+}
+.col:nth-child(9){
+    font-weight: bold;
+}
+.row .col h1{
+   color: rgb(73, 236, 73);
+}
+/* -------------------------------secound part end */
+/* ------------------------------------------------third part */
+.third-part{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    padding: 1.5rem;
+    box-sizing: border-box;   
+}
+.images{
+    height: 50vh;
+    background-image: url(../media/Screenshot\ 2025-12-08\ 191808.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: none;
+}
+.third-button button{
+    
+    font-size: 1rem;
+    border-radius: 20px;
+    padding: 5px;
+    box-sizing: border-box;
+    background-color:rgb(73, 236, 73);
+    display: block; 
+    margin: 2rem auto;
+
+}
+/* ------------third  end  */
+/* ---------------------------------position part  start*/
+.clients{
+    height: 100vh;
+    width: 100%;
+    background-color: rgba(185, 178, 178, 0.527);
+}
+.clients h1{
+    text-align: center;
+    font-weight: 900;
+    font-size: 3.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.two-para{
+    height: 40vh;
+    width: 100%;
+    /* background-color: rgb(254, 255, 254); */
+    position: relative;
+    
+}
+.jeffry{
+    height: auto;
+    width: 35%;
+    background-color: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    left: 10%;
+    top: 4rem;
+    
+}
+.jeffry span{
+    font-weight: bolder;
+    text-align: end;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.jeffry-img{
+    height: 80px;
+    width: 80px;
+    background-image: url(../media/download\ \(1\).jpeg);
+    background-repeat: no-repeat;
+    background-position: none;
+    background-size: cover;
+    border-radius: 10px;
+    border-radius: 50%;
+    position: absolute;
+    top: 10px;
+    left: 7%;
+    z-index:5 ;
+
+}
+.maria{
+    height: auto;
+    width: 35%;
+    background-color: white;
+    border-radius: 10px;
+    padding: 1.5rem;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    right: 12%;
+    top: 4rem;
+
+}
+.maria span{
+    font-weight: bolder;
+    text-align: end;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.maria-img{   
+    height: 80px;
+    width: 80px;
+    background-image: url(../media/Screenshot\ 2025-12-08\ 191808.png);
+    background-repeat: no-repeat;
+    background-position: none;
+    background-size: cover;
+    border-radius: 50px;
+    position: absolute;
+    z-index: 4;
+    /* bottom: 1rem; */
+    top: 10px;
+    right: 43%;
+
+
+}
+/*------------------------------------------------ position part end */
+/* ------------------------------------------project part */
+.project{
+    height: 70vh;
+    width: 100%;
+    background-color: rgb(73, 236, 73);
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.project h1{
+    text-align: center;
+    font-weight: 900;
+    font-size: 3.5rem;
+   
+}
+.project-para{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+}
+.flex{
+    width: 35%;
+    /* background-color: black; */
+}
+.flex-para{
+    width:35%;
+    /* background-color: black; */
+
+}
+.project-two-para{
+    display: flex;
+    justify-content: space-evenly;
+    margin: 3rem auto;
+}
+.pro-a{
+    height: auto;
+    width: 40%;
+}
+.project button{
+     font-size: 1rem;
+    border-radius: 20px;
+    display: block; 
+    margin: 2rem auto ;
+    padding: 10px;
+    box-sizing: border-box;
+    background-color: white;
+}
+/* ......................................part 6 development */
+.dev-parent{
+    height: auto;
+    width: 100%;
+}
+.dev-child{
+    height: auto;
+    width: 45%;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+.development{
+    display: flex;
+}
+
+.dev h1{
+    font-size: 4rem;
+    font-weight: 800;
+    color: rgb(0, 0, 0);
+
+}
+
+.dev-one i{
+    height: 10vh;
+    font-size: 3rem;
+    color: rgb(73, 236, 73);
+    padding: 1.5rem;
+    box-sizing: border-box;
+}
+.design-t i{
+     height: 10vh;
+    font-size: 3rem;
+    color: rgb(73, 236, 73);
+    padding: 1.5rem;
+    box-sizing: border-box;
+    
+
+}
+.design-two h1{
+    font-size: 4rem;
+    font-weight: 800;
+    
+
+}
+.new-three h1{
+    font-size: 4rem;
+    font-weight: 800; 
+    
+}
+.new-t i{
+     height: 10vh;
+    font-size: 3rem;
+    color: rgb(73, 236, 73);
+    padding: 1.5rem;
+    box-sizing: border-box;
+}
+/* --------------------------------development end 6th  */
+
+/* ----------------------------------------------slider */
+/* external css: flickity.css */
+/* 
+* { box-sizing: border-box; }
+
+body { font-family: sans-serif; }
+
+.carousel {
+  background: #EEE;
+  /* margin: auto 2rem; */
+  /* height: 80vh; */
+
+
+/* .carousel-cell {
+  width: 66%;
+  height: 50vh;
+  margin-right: 10px;
+  background: #8C8;
+  border-radius: 5px;
+  counter-increment: gallery-cell;
+  background-image: url(../media/Screenshot\ 2025-12-08\ 191808.png);
+  background-position: none;
+  background-repeat: no-repeat;
+  background-size: cover;
+} */
+
+/* cell number */
+/* .carousel-cell:before {
+  display: block;
+  text-align: center;
+  content: counter(gallery-cell);
+  line-height: 200px;
+  font-size: 80px;
+  color: white;
+} */ */
+/* -------------------------------------slider part end */
+/*-------------------------------------------------- secound last */
+.sec-last{
+    height: auto;
+    width: 100%;
+    margin: 2rem auto;
+    
+}
+.four-child{
+    height: auto;
+    width: 90%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: auto;
+}
+.nina{
+    height: 60vh;
+    /* width: 45%;  */
+    flex-basis: 46%;
+    display: flex;
+    background-color: rgb(243, 243, 245);
+
+}
+.pic{
+    height: auto;
+    width: 50%;
+    background-image: url(../media/Screenshot\ 2025-12-08\ 191808.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: none;
+}
+.para-a{
+    height: auto;
+    width: 50%; 
+    padding: 3rem 1rem;
+    box-sizing: border-box;
+
+}
+.nina:nth-child(2),.nina:nth-child(3){
+    background-color:rgb(73, 236, 73);
+}
+
+/* --------------------------footer */
+.icon-parent{
+    height: 30vh;
+    width: 100%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    /* color: white; */
+}
+.icon-parent i{
+    height: 30vh;
+    color: white;
+    font-size: 2rem;
+    line-height: 2;
+}
+.icon-parent li{
+    list-style-type: none;
+
+}
+/* .icon-parent{
+    height: 30vh;
+    width: auto;
+    color: white;
+} */
+.foot{
+    height: auto;
+    width: 100%;
+   background-color:rgb(73, 236, 73);
+}
+.footer-main p{
+    text-align: center;
+    line-height: 2;
+    font-size:small;
+}
+.footer-main h1{
+    text-align: center;
+    font-weight: 900;
+    font-size: 3rem;
+}
+.days p{
+    text-align: center;
+    line-height: 2;
+    font-size: 1rem;
+    font-weight: 900;
+
+}
+/*---------------------- media query start--------- */
+
+/*--------- media querry navbar */
+@media (max-width:600px) {
+nav ul{
+      display:block;
+      text-align: center;
+}    
+}
+
+/* design meedia query */
+@media (max-width:900px) {
+
+.dig-design{
+    width: 40%;
+}
+
+.dig-design h1{
+    font-size: 4rem;
+}
+.dig-design {
+    font-size: small;
+    text-align: justify;
+    /* text-align: center; */
+    /* line-height: 1.5; */
+
+}   
+}
+@media (max-width:700px) {
+
+.dig-design{
+    height: auto;
+    width: 50%;
+}
+}
+@media (max-width:435px) {
+.digital{
+    height: 90vh;
+
+}
+.dig-design{
+    width: 60%;
+}
+.dig-design h1{
+    font-size: 3rem;
+}
+.dig-design p{
+    font-size: 1rem;
+}
+}
+
+
+/* ------------------------------------media query secound part */
+@media (max-width:775px) {
+.secound-part{
+    height: auto;
+    width: 100%;
+    background-color: rgb(255, 253, 251);
+}
+.first-para p{
+    width: 100%;
+    font-weight: bold;
+    
+}
+.row{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.col:nth-child(9){
+    font-weight: bold;
+}  
+
+/* -----------------------------mobile */
+@media (max-width:435px){
+
+.first-para {
+    width: 100%;
+    font-weight: bold;
+}
+.row{
+    display: grid;
+    grid-template-columns: repeat(1,1fr);
+    gap: 10px;
+}
+
+}
+}
+/* -----------------------------media query images part */
+@media (max-width:775px) {
+.third-part{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    
+}
+
+.images{
+    height: 50vh;
+    background-image: url(../media/Screenshot\ 2025-12-08\ 191808.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: none;
+}
+
+@media (max-width:500px){
+.third-part{
+    height: auto;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    display: block;
+    
+}
+.images{
+    height: 60vh;
+    background-image: url(../media/Screenshot\ 2025-12-08\ 191808.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: none;
+
+}
+.third-button button{
+    font-size: 1rem;
+    border-radius: 20px;
+    padding: 5px;
+    box-sizing: border-box;
+    background-color:rgb(73, 236, 73);
+    display: block; 
+    margin: 2rem auto;
+
+}
+}
+}
+
+
+
+/* --------------------------------media query client */
+@media (max-width:775px){
+.clients{
+    height: 100vh;
+    width: 100%;
+    background-color: rgba(185, 178, 178, 0.527);
+    
+}
+.clients h1{
+    text-align: center;
+    /* font-weight: 900; */
+    /* font-size: 2rem; */
+    font-size: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.jeffry{
+    width: 35%;
+    left: 10%;
+    top: 4rem; 
+}  
+.maria{
+    width: 35%;
+     right: 12%;
+    top: 4rem;
+
+}
+}
+
+@media (max-width:435px){
+.two-para{
+    /* height: auto; */
+    width: 100%;
+    font-size: small;  
+    /* display: block; */
+}
+.jeffry{
+    width: 80%;
+    left: 10%;
+    top: 2rem; 
+    background-image:url(../media/download\ \(1\).jpeg);
+    background-position: none;
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+    line-height: 1.5;
+}  
+.maria{
+    width: 80%;
+    left: 10%;
+     top: 13rem;
+     background-image:url(../media/download\ \(1\).jpeg);
+     background-position: none;
+     background-repeat: no-repeat;
+     background-size: cover;
+     color: white;
+     line-height: 1.5;
+}
+.jeffry-img{
+    display: none;
+}
+.maria-img{
+    display: none;
+}
+
+.clients h1{
+    font-size: 1.5rem;
+    /* font-weight: lighter; */
+}
+}
+
+/* --------------------------project part */
+@media (max-width:775px) {
+.project{
+    height: auto;
+    width: 100%;
+    background-color: rgb(73, 236, 73);
+    font-family: Arial, Helvetica, sans-serif;
+
+}    
+@media (max-width:435px){
+.project{
+    height: auto;
+    width:100%;
+    background-color: rgb(73, 236, 73);
+    font-family: Arial, Helvetica, sans-serif;
+    
+
+}
+}  
+}
+
+/* -----------------------------------develpopment */
+@media (max-width:435px) {
+.dev-parent{
+    height: auto;
+    width: 100%;
+}
+.dev-child{
+    height: auto;
+    width: 90%;
+    margin: auto;
+    font-family: Arial, Helvetica, sans-serif;
+    
+} 
+.development{
+    
+    text-align: center;
+    font-size: small;
+    text-align: start;
+} 
+.development h1{
+    text-align: center;
+} 
+
+} 
+
+/*-------------------------------------- slider media query */
+
+
+
+/* -------------------------------------slider */
+
+/*------------------------ sec last part */
+@media (max-width:780px) {
+.sec-last{
+    height: auto;
+    width: 100%;
+    margin: 2rem auto;
+    
+}
+.four-child{
+    height: auto;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: auto;
+}
+.nina{
+    height: auto;
+    width: 100%; 
+    flex-basis: 46%;
+    display: flex;
+    background-color: rgb(243, 243, 245);
+    flex-wrap: wrap;
+
+}
+.pic{
+    height: auto;
+    width: 50%;
+    background-image: url(../media/Screenshot\ 2025-12-08\ 191808.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: none;
+}  
+/* .para-a{
+    height: auto;
+    width: 50%; 
+    padding: 3rem 1rem;
+    box-sizing: border-box;
+} */
+@media (max-width:435px)  {
+.sec-last{
+    height: auto;
+    width: 100%;
+    margin: 2rem auto;
+    
+}
+.four-child{
+    height: auto;
+    width: 100%;
+    display: block;
+}
+.nina{
+    height: auto;
+    width: 100%; 
+    flex-basis: 46%;
+    display: flex;
+    background-color: rgb(243, 243, 245);
+    flex-wrap: wrap;
+    
+
+}
+.pic{
+    height: auto;
+    width: 50%;
+    background-image: url(../media/Screenshot\ 2025-12-08\ 191808.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: none;
+}  
+
+}
+}
+
+
+
+
+
+
+
+    
+ 
+
+
+
